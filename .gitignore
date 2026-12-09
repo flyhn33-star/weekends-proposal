@@ -1,0 +1,14 @@
+# 비밀값 — 절대 올리지 않음
+.env
+
+# 공개(GitHub Pages)에는 아래에 적은 파일만 올린다. 나머지는 전부 제외.
+/*
+!/.gitignore
+!/index.html
+!/위켄즈/
+/위켄즈/*
+!/위켄즈/제안서.html
+!/위켄즈/assets/
+/위켄즈/assets/*
+!/위켄즈/assets/*.jpg
+!/위켄즈/assets/*.png
